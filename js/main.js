@@ -55,7 +55,7 @@ function setupStickyNavbarOnScroll() {
     }
 setupStickyNavbarOnScroll();
 
-//make for currenst year
+
 const currentYearElement = document.getElementById('year');
   const year = new Date().getFullYear();
   currentYearElement.textContent = year;
